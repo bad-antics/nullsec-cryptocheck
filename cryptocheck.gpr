@@ -1,0 +1,33 @@
+project CryptoCheck is
+
+   for Source_Dirs use ("src");
+   for Object_Dir use "obj";
+   for Exec_Dir use "bin";
+   for Main use ("cryptocheck.adb");
+
+   package Compiler is
+      for Switches ("Ada") use 
+        ("-gnat2012",      -- Ada 2012 standard
+         "-gnata",         -- Enable assertions
+         "-gnatwa",        -- All warnings
+         "-gnatwe",        -- Warnings as errors
+         "-gnaty",         -- Style checks
+         "-gnatyO",        -- Overriding check
+         "-gnatVa",        -- All validity checks
+         "-gnatf",         -- Full errors
+         "-gnatq",         -- Don't quit on errors
+         "-gnato",         -- Overflow checking
+         "-fstack-check",  -- Stack checking
+         "-O2",            -- Optimization
+         "-g");            -- Debug info
+   end Compiler;
+
+   package Binder is
+      for Switches ("Ada") use ("-E");  -- Exception traceback
+   end Binder;
+
+   package Linker is
+      for Switches ("Ada") use ("-g");
+   end Linker;
+
+end CryptoCheck;
