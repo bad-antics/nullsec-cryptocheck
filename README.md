@@ -4,10 +4,10 @@
 
 ![Ada](https://img.shields.io/badge/Ada-2012-02599C?style=for-the-badge&logo=ada)
 ![SPARK](https://img.shields.io/badge/SPARK-Verifiable-orange?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-Hardened-red?style=for-the-badge&logo=shield)
+![Security](https://img.shields.io/badge/Security-Secure-red?style=for-the-badge&logo=shield)
 ![License](https://img.shields.io/badge/License-Proprietary-purple?style=for-the-badge)
 
-**Hardened Cryptographic Implementation Verifier**
+**Secure Cryptographic Implementation Verifier**
 
 *Formal verification capable with Design by Contract*
 
@@ -19,7 +19,7 @@
 
 ## 🎯 Overview
 
-NullSec CryptoCheck is a hardened cryptographic implementation verifier written in Ada. It scans source code for weak cryptographic patterns, hardcoded keys, and other security vulnerabilities. Ada's strong typing and SPARK subset provide formal verification capabilities.
+NullSec CryptoCheck is a Secure cryptographic implementation verifier written in Ada. It scans source code for weak cryptographic patterns, hardcoded keys, and other security vulnerabilities. Ada's strong typing and SPARK subset provide formal verification capabilities.
 
 ## ✨ Features
 
