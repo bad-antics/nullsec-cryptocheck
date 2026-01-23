@@ -29,7 +29,7 @@ NullSec CryptoCheck is a hardened cryptographic implementation verifier written 
 - **📊 Entropy Check** - Measure data entropy for randomness
 - **✅ Formal Proofs** - SPARK subset for verification
 
-## 🛡️ Security Hardening
+## 🛡️ Security Features
 
 ```
 ┌─────────────────────────────────────────────┐
